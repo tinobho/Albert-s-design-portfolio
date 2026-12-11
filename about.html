@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ===== HEAD: page setup (nothing here is visible on the page itself) ===== -->
+  <!-- charset tells the browser how to read text characters;
+       viewport makes the page scale correctly on phones and tablets -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- The text shown in the browser tab and in search results -->
+  <title>About – Albert Ho</title>
+
+  <!-- Links this page to its external stylesheet (all the visual styling) -->
+  <link rel="stylesheet" href="css/about.css" />
+  <!-- Loads the Phosphor icon library so we can use <i class="ph ..."> icons -->
+  <script defer src="https://unpkg.com/@phosphor-icons/web@2.1.2"></script>
+</head>
+
+<body>
+
+  <!-- ===== HEADER / NAVBAR: fixed bar across the top of every page ===== -->
+  <!-- Contains the site name (brand), the desktop menu links, and a
+       hamburger button that only appears on small screens -->
+  <header>
+    <!-- Site logo/name; clicking it returns to the home page -->
+    <a class="brand" href="index.html">Your<span>Portfolio</span></a>
+    <!-- Desktop menu (hidden on phones); "active" highlights the current page -->
+    <nav class="desktop-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="multimedia.html">Multimedia</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <!-- Hamburger button (phones only); onclick runs the JavaScript function
+         toggleMobileNav() to open/close the slide-in menu below -->
+    <button class="mobile-toggle" aria-label="Open menu" onclick="toggleMobileNav()"><span></span></button>
+  </header>
+
+  <!-- ===== MOBILE NAV: slide-in menu panel for small screens ===== -->
+  <!-- Hidden off-screen by default; CSS slides it in when JavaScript adds
+       the "open" class. Each link also closes the menu when tapped. -->
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="index.html"      onclick="toggleMobileNav()">Home</a>
+    <a href="about.html" class="active" onclick="toggleMobileNav()">About</a>
+    <a href="projects.html"   onclick="toggleMobileNav()">Projects</a>
+    <a href="multimedia.html" onclick="toggleMobileNav()">Multimedia</a>
+    <a href="contact.html"    onclick="toggleMobileNav()">Contact</a>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <!-- padding-top:64px pushes content down so the fixed header doesn't cover it -->
+  <main class="page-main">
+
+    <!-- ===== HERO SECTION: big dark banner at the top of the page ===== -->
+    <!-- Uses a full-width background image with the page title layered on top -->
+    <section class="page-hero hero-image">
+
+      <!-- Decorative background photo that fills the whole hero.
+           alt="" + aria-hidden hide it from screen readers since it is
+           decoration, not content -->
+      <img
+        class="page-hero-media"
+        src="images/about-hero.jpg"
+        alt="Hello there!" />
+
+      <!-- The text that sits on top of the hero image -->
+      <div class="page-hero-content">
+        <!-- Small pill-shaped label ("eyebrow") above the main heading -->
+        <span class="page-hero-eyebrow">
+          <i class="ph-fill ph-sparkle" aria-hidden="true"></i>
+          About Me
+        </span>
+        <h1>Hi, I'm Albert Ho</h1>
+        <p>I enjoy music. I enjoy creating. I enjoy imagining.</p>
+
+        <!-- Row of decorative circular icons under the intro text -->
+        <div class="page-hero-icons" aria-hidden="true">
+          <i class="ph ph-music-notes" title="Music"></i>
+          <i class="ph ph-film-strip" title="Video"></i>
+          <i class="ph ph-image" title="Images"></i>
+          <i class="ph ph-palette" title="Design"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BIO SECTION: profile photo + "My Story" paragraphs ===== -->
+    <!-- Two-column layout: photo on the left, text on the right
+         (stacks into one column on small screens via CSS) -->
+    <section class="bio-section">
+      <div class="bio-inner">
+
+        <!-- Left column: profile photo inside a gradient frame.
+             "fade-up" makes it animate in when scrolled into view -->
+        <div class="bio-photo fade-up">
+          <div class="bio-photo-frame">
+            <img src="images/headshot.jpg" alt="Blurry picture of me" loading="lazy" />
+          </div>
+        </div>
+
+        <!-- Right column: the written bio -->
+        <div class="bio-text fade-up">
+
+          <!-- Small uppercase label above the heading -->
+          <span class="section-label">My Story</span>
+
+          <h2>Albert Ho</h2>
+
+          <p>
+            Hello, I am a Virginia native by the name of Albert Ho. I was drawn to NOVA
+            because of its branching opportunities, and multimedia seems to be useful in 
+            many of the paths I am curious about exploring.
+
+          </p>
+          <p>
+            I think what I'm learning with could be useful in my personal endeavors,
+            as well as potentially useful to others who may not have the time to learn
+            how to work with multimedia, and may look for those who know a thing or two 
+            in that field.
+          </p>
+          <p>
+            I think this course gives me more context to work with when 
+            walking the lines that divide conventional design ideas and 
+            all else that lies beyond that. I would like to learn how to 
+            experiment without jumping too far off the deep end of 
+            visual and audio design. 
+            
+          </p>
+
+          <!-- "At a glance" card: quick facts, one icon + label + value per row -->
+          <div class="glance">
+            <div class="glance-title">At a glance</div>
+            <div class="glance-row">
+              <i class="ph ph-map-pin" aria-hidden="true"></i>
+              <span class="glance-label">Location</span>
+              <span class="glance-value">Northern Virginia</span>
+            </div>
+            <div class="glance-row">
+              <i class="ph ph-graduation-cap" aria-hidden="true"></i>
+              <span class="glance-label">Program</span>
+              <span class="glance-value">IT / Multimedia</span>
+            </div>
+            <div class="glance-row">
+              <i class="ph ph-star" aria-hidden="true"></i>
+              <span class="glance-label">Semester</span>
+              <span class="glance-value">Fall 2026</span>
+            </div>
+            <div class="glance-row">
+              <i class="ph ph-lightbulb" aria-hidden="true"></i>
+              <span class="glance-label">Passion</span>
+              <span class="glance-value">Multimedia, music, creation</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION SECTION: vertical timeline of courses/experience ===== -->
+    <!-- Each timeline-item = one entry: a round dot (icon) plus text.
+         "active" dot = current course; "done" dots = completed steps -->
+    <section class="edu-section">
+      <div class="edu-inner">
+        <span class="section-label fade-up">Education</span>
+        <h2 class="fade-up">My learning journey</h2>
+
+        <div class="timeline">
+
+          <!-- Timeline entry 1: the current course (highlighted dot) -->
+          <div class="timeline-item fade-up">
+            <div class="timeline-dot active"><i class="ph ph-star" aria-hidden="true"></i></div>
+            <div class="timeline-content">
+              <div class="meta">This semester</div>
+              <h3>ITE 170 — Multimedia Capstone</h3>
+              <p>
+                Focused mostly on current applications of multimedia skills such as: 
+                video creation and composition, crafting posters, and earning certification for design tools.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline entry 2: a completed course or experience (check-mark dot) -->
+          <div class="timeline-item fade-up">
+            <div class="timeline-dot done"><i class="ph ph-check" aria-hidden="true"></i></div>
+            <div class="timeline-content">
+              <div class="meta">Earlier</div>
+              <h3>Previous Sources of Experience</h3>
+              <p>Hours spent on the computer had given me a few opportunities to at least
+                learn how to work my way around certain multimedia software.</p>
+            </div>
+          </div>
+
+          <!-- Timeline entry 3: background before NOVA (check-mark dot) -->
+          <div class="timeline-item fade-up">
+            <div class="timeline-dot done"><i class="ph ph-check" aria-hidden="true"></i></div>
+            <div class="timeline-content">
+              <div class="meta">Before NOVA</div>
+              <h3>What brought you to multimedia?</h3>
+              <p>I've always had some desire to create, and I felt as though I could channel that
+                passion by learning a bit more about its applications.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CALL-TO-ACTION BAND: invites visitors to the Projects page ===== -->
+    <section class="cta-band">
+      <div class="cta-inner fade-up">
+        <div class="cta-text">
+          <h2>Ready to see my work?</h2>
+          <p>See my poster, midterm exam, and Canva certificates.</p>
+        </div>
+        <a href="projects.html" class="btn-primary">View Projects <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER: copyright line shown at the bottom of every page ===== -->
+  <footer>
+    <p>© Albert Ho · ITE 170 · Multimedia Capstone · NOVA Annandale</p>
+  </footer>
+
+  <!-- ===== JAVASCRIPT: small scripts that make the page interactive ===== -->
+  <script>
+    // Opens/closes the mobile menu.
+    // Adding or removing the "open" class lets the CSS slide the panel in or out.
+    function toggleMobileNav() {
+      document.getElementById("mobileNav").classList.toggle("open");
+    }
+
+    // Closes the mobile menu if the user clicks anywhere OUTSIDE of it.
+    // "e" is the click event; e.target is the exact element that was clicked.
+    document.addEventListener("click", function(e) {
+      const nav = document.getElementById("mobileNav");           // the slide-in menu
+      const toggle = document.querySelector(".mobile-toggle");    // the hamburger button
+      // If the click was not inside the menu and not on the button, close the menu
+      if (!nav.contains(e.target) && !toggle.contains(e.target)) nav.classList.remove("open");
+    });
+
+    // Scroll animation: an IntersectionObserver "watches" elements and tells us
+    // when they scroll into the visible part of the screen.
+    const observer = new IntersectionObserver(
+      function(entries) {
+        entries.forEach(function(entry) {
+          // When an element becomes visible, add the "visible" class (CSS fades
+          // it in) and stop watching it so the animation only runs once.
+          if (entry.isIntersecting) { entry.target.classList.add("visible"); observer.unobserve(entry.target); }
+        });
+      },
+      // threshold 0.1 = trigger when 10% of the element is visible;
+      // rootMargin -40px = wait until it is 40px above the bottom edge
+      { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
+    );
+    // Find every element with the "fade-up" class and start watching it
+    document.querySelectorAll(".fade-up").forEach(function(el) { observer.observe(el); });
+  </script>
+
+</body>
+</html>

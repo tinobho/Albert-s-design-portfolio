@@ -1,0 +1,103 @@
+=== CITATIONS ===
+Keep this file in your capstone folder. Add to it as you go.
+If you borrowed it, cite it. If AI made it, cite it. Not sure? Cite it.
+
+AI-ASSISTED CODE
+----------------
+Tool:
+Prompt:
+Used in:
+Changes:
+
+AI-GENERATED MEDIA
+------------------
+File: images/hero-2.jpg
+Tool: ChatGPT
+Prompt: Generate an image of an orangutan 
+wearing business-casual attire walking down the 
+streets of a typical urban city. Have them holding a 
+briefcase in one hand and looking at the watch on their other hand. 
+Any humans in the background are to be made minimal in number and 
+diverse in race.
+
+File: images/hero-3.jpg
+Tool: ChatGPT
+Prompt: Generate an image of a shoebill stork 
+in a setting that looks like the surface of the moon. 
+Show the distant planet Earth in the sky, as though it were 
+visible from our point of view on the moon. 
+Also plant an American flag next to the shoebill stork.
+
+File: images/gallery-3.jpg
+Tool: ChatGPT
+Prompt: generate an image of a computer monitor that 
+depicts a person inside the monitor painting over a 
+digital graphic poster as if they were creating it by hand.
+
+File: images/gallery-4.jpg
+Tool: Google Gemini
+Prompt: Generate a poster with 3 key poses of a person transitioning from 
+waking up to running. Background should be sky blue with the specified texts on
+the poster.
+
+File: contact-hero.jpg
+Tool: ChatGPT
+Prompt: I want an image of a bunch of letters flying into one mailbox
+ planted in the ground as it typically would be. This should all be on a 
+ plain white backdrop with no background details. The letters should be 
+ flying into the mailbox in a cone formation, as they are all trying to 
+ squeeze into the mailbox. I also want the image to be made in a cartoon 
+ style.
+
+ File: hero-1.jpg
+ Tool: ChatGPT
+ Prompt: generate an image of a computer monitor that depicts a 
+ person inside the monitor painting over a digital graphic poster 
+ as if they were creating it by hand.
+
+ File: multimedia-hero.jpg
+ Tool: ChatGPT
+ Prompt: In a landscape photo, I want a cartoon depicting a line of painters painting on a 
+ canvas. They are all lined up single file, facing right, and they are all painting an image 
+ of the painter sitting in front of them. You do not need to put too much detail onto what is on 
+ each painters canvas, I just said that as a reference for how they should be positioned.
+
+File: projects-hero.jpg
+Tool: ChatGPT
+Prompt: generate an image of someone inside a computer monitor. have them doing what looks like 
+painting the surface of the monitor from inside the monitor. I want this image in a landscape ratio.
+
+
+MEDIA SOURCES
+-------------
+What it is: Music party poster
+  File: hero-1.jpg
+  Source: Created by me
+
+What it is: Save the Bees poster
+  File: feature-design.jpg
+  Source: Created by me
+
+What is it: Canva layered photos
+  Files: gallery 1, 2
+  Source:Created by me using Canva
+
+What is it: "Hello there" about page banner
+  Files: about-hero.jpg
+  Source: Canva
+
+What is it: song
+  Files: my-song.mp3
+  Source: Infraction on YouTube
+
+  
+Font
+  Name:
+  Source:   Google Fonts
+  URL:
+  License:  SIL Open Font License
+
+Icon set
+  Source:   Phosphor Icons
+  URL:      https://phosphoricons.com
+  License:  MIT
